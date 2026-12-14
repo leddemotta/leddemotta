@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/leddemotta"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"/></a>
-  <a href="mailto:ledde.motta@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
   <a href="https://bricksglue.com"><img src="https://img.shields.io/badge/Bricks%20Glue-FF6B6B?style=for-the-badge&logo=wordpress&logoColor=white" target="_blank"/></a>
 </p>
 
